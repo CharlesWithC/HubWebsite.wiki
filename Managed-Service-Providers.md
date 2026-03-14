@@ -1,4 +1,4 @@
-A list of managed hosting providers can be found here.
+A list of managed Service providers can be found here.
 
 Note that we do not endorse any of these services, and this page is for information only.
 
