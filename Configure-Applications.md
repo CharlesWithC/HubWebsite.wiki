@@ -2,11 +2,11 @@ The application plugin enables users to submit applications, expressing their in
 
 Before users can submit applications, you must create at least one application type. Navigate to **Configuration - Application**, and click **+** to begin the creation process.
 
-<img width="1516" height="669" alt="image" src="https://github.com/user-attachments/assets/012d09b5-4c87-4643-a59c-bd3ef6f16eeb" />
+<img alt="image" src="https://github.com/user-attachments/assets/012d09b5-4c87-4643-a59c-bd3ef6f16eeb" />
 
 For your convenience,  we provide a list of default applications which may be used to start up your Drivers Hub. You may simply click the overwrite button to import them. Note that you still have to save and reload the config for changes to take effect.
 
-<img width="1513" height="344" alt="image" src="https://github.com/user-attachments/assets/89753aaf-fdd7-4641-84ac-051fe8a61728" />
+<img alt="image" src="https://github.com/user-attachments/assets/89753aaf-fdd7-4641-84ac-051fe8a61728" />
 
 ## Attributes
 
@@ -35,7 +35,7 @@ For your convenience,  we provide a list of default applications which may be us
 
 We provide an easy-to-use form builder for you to create application forms. Click **Open Form Builder** to start it.
 
-<img width="1011" height="562" alt="image" src="https://github.com/user-attachments/assets/27cb6d63-9797-4d1e-8f22-60633aad3fff" />
+<img alt="image" src="https://github.com/user-attachments/assets/27cb6d63-9797-4d1e-8f22-60633aad3fff" />
 
 There are 9 types of items: Information, Short answer, Paragraph, Number, Date time, Date, Dropdown, Multiple choice, Checkboxes. They are mostly straightforward, and below are descriptions of some advanced features.
 
