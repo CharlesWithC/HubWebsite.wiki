@@ -3,11 +3,11 @@ Ranks, or levels, are utilized to measure driver activity based on total earned 
 To create a rank, go to **Configuration - Ranks**, click **+**, and complete the input form.  
 ***Name** and **Points** are required fields, while the others are optional.
 
-<img width="1519" height="525" alt="image" src="https://github.com/user-attachments/assets/57c94a7b-a821-42e2-a8ac-67e642620871" />
+<img alt="image" src="https://github.com/user-attachments/assets/57c94a7b-a821-42e2-a8ac-67e642620871" />
 
 For your convenience,  we provide a list of default ranks which may be used to start up your Drivers Hub. You may simply click the overwrite button to import them. Note that you still have to save and reload the config for changes to take effect.
 
-<img width="1518" height="549" alt="image" src="https://github.com/user-attachments/assets/11e0f0ef-db80-4dcf-ba90-8edbbf2bf060" />
+<img alt="image" src="https://github.com/user-attachments/assets/11e0f0ef-db80-4dcf-ba90-8edbbf2bf060" />
 
 ## Attributes
 
