@@ -3,11 +3,11 @@ The role system is a vital component of the Drivers Hub, governing user permissi
 To create a role, navigate to **Configuration - Roles**, click **+**, and complete the input form.  
 \***Name** and **Order ID** are required fields while the others are all optional.
 
-<img width="1513" height="215" alt="image" src="https://github.com/user-attachments/assets/a2e2e708-b189-4a11-94fa-7be2a99766a1" />
+<img alt="image" src="https://github.com/user-attachments/assets/a2e2e708-b189-4a11-94fa-7be2a99766a1" />
 
 For your convenience,  we provide a list of default roles which may be used to start up your Drivers Hub. You may simply click the overwrite button to import them. Note that you still have to save and reload the config for changes to take effect.
 
-<img width="1504" height="564" alt="image" src="https://github.com/user-attachments/assets/491e9e45-43c0-4ae4-949e-87ddbc438a39" />
+<img alt="image" src="https://github.com/user-attachments/assets/491e9e45-43c0-4ae4-949e-87ddbc438a39" />
 
 ## Attributes
 
