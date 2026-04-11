@@ -4,5 +4,6 @@ Note that we do not endorse any of these services, and this page is for informat
 
 - CHub - Drivers Hub
   - https://chub.page/
-  - The *official* hosting provider. Separated from the main project to become an independent service.
-  - Currently undergoing major updates to better serve the community.
+  - Originally part of the main project, separated in early 2026 for operational purposes.
+  - Currently an official partner of the main project.
+  - *Not accepting sign-ups at the moment due to website/portal revamp.*
